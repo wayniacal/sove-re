@@ -1,0 +1,87 @@
+base_url = "https://sove.re"
+
+title = "Soverents"
+description = "Neutral, open source community commons for the network-societies ecosystem"
+
+default_language = "en"
+compile_sass = true
+minify_html = true
+build_search_index = true
+generate_feeds = true
+taxonomies = [
+    {name = "tags", feed = true},
+]
+
+theme = "abridge"
+
+[search]
+index_format = "elasticlunr_json"
+include_title = true
+include_description = true
+include_content = true
+
+[markdown]
+bottom_footnotes = true
+render_emoji = false
+external_links_target_blank = true
+external_links_no_follow = false
+external_links_no_referrer = false
+smart_punctuation = false
+
+
+[extra]
+menu = [
+    {url = "network-societies", name = "Network Societies", slash = true, blank = false, size="s110"},
+    {url = "technology", name = "Technology", slash = true, blank = false, size="s110"},
+    {url = "philosophy", name = "Philosophy", slash = true, blank = false, size="s110"},
+    {url = "countries", name = "Countries", slash = true, blank = false, size="s110"},
+    {url = "glossary", name = "Glossary", slash = true, blank = false, size="s110"},
+    {url = "people", name = "People", slash = true, blank = false, size="s110"},
+]
+menu_footer = [
+    {url = "about", name = "About", slash = true, blank = false, size="s90"},
+    {url = "meta/contribute", name = "Contribute", slash = true, blank = false, size="s90"},
+]
+
+toc = true
+recent = false
+series = false
+
+meta_index = { position="bottom", size="s90", author=false, readtime=false, readstring="min", date=true, updated=false, categories_tags=true, divider="" }
+meta_post = { position="top", size="s95", author=false, readtime=false, readstring="min read", date=true, updated=true, categories_tags=true, divider="" }
+
+hide_section_dates = true
+title_size_index = "s85"
+footer_size = "s80"
+copyright = false
+footer_credit = false
+
+textlogo = '<font color="#8B6BA4">S</font>overents'
+
+sitedesc = true
+headhr = false
+foothr = false
+
+title_separator = "|"
+title_addition = "Soverents Commons"
+author = "Soverents"
+keywords = "network societies, pop-up cities, zuzalu, cypherpunk, lunarpunk, governance, digital nomad"
+seo = true
+
+# Social links
+feed = true
+mastodon = "https://grange.la/@b0y"
+github = "ha1ix/wiki.sove.re"
+
+# Resource config
+uglyurls = false
+integrity = false
+js_bundle = true
+js_copycode = true
+js_email_encode = false
+js_prestyle = false
+js_switcher = true
+js_switcher_default = "light"
+search_library = "elasticlunr"
+stylesheets = ["abridge.css"]
+pwa = false

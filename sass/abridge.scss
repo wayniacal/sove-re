@@ -1,0 +1,71 @@
+@use '../themes/abridge/sass/abridge' with (
+  $font: 'Hermit' ui-monospace Menlo Monaco Consolas monospace,
+  $font-mono: 'Hermit' ui-monospace Menlo Monaco Consolas monospace,
+  $mw: 72%,
+  $mb: 1280px,
+
+  $abridgeMode: "switcher",
+  $switcherDefault: "light",
+  $syntax-mode: "auto",
+
+  $color: "blue",
+
+  $color-syntax: "abridge",
+  $syntax: true,
+
+  $enable-icons: true,
+  $ic: true,
+
+  $icon-rss: true,
+  $icon-mail: false,
+  $icon-mastodon: true,
+  $icon-element: false,
+  $icon-matrix: false,
+  $icon-buymeacoffee: false,
+  $icon-kofi: false,
+  $icon-twitter: false,
+  $icon-facebook: false,
+  $icon-linkedin: false,
+  $icon-codeberg: false,
+  $icon-gitlab: false,
+  $icon-github: true,
+  $icon-github-sponsor: false,
+  $icon-bitbucket: false,
+  $icon-python: false,
+  $icon-docker: false,
+  $icon-stack: false,
+  $icon-instagram: false,
+  $icon-pixelfed: false,
+  $icon-pinterest: false,
+  $icon-discord: false,
+  $icon-twitch: false,
+  $icon-youtube: false,
+  $icon-peertube: false,
+  $icon-researchgate: false,
+  $icon-telegram: false,
+
+  // Dark Colors — purple/green matching Wiki.js custom theme
+  $c1d: #1a1225,// Background Primary (very dark purple)
+  $c2d: #2a1f38,// Background Secondary (dark purple)
+  $c3d: #3d2f52,// Borders, blockquote edge (muted purple)
+  $c4d: #7a6b8a,// Disabled, secondary borders
+  $a1d: #8fcf9a,// link color (light forest green)
+  $a2d: #a8e0b0,// link hover (lighter green)
+  $a3d: #b89fcc,// h1-h2 hover (light purple)
+  $a4d: #7abc86,// link visited (muted green)
+
+  // Light Colors — white bg, purple headers, green links (from Wiki.js)
+  // Wiki.js vars: --override: #8B6BA4, --darker-violet: #533D6B,
+  //              --fern-green: #587D5F, --fluo-green: #69A974
+  $f1: #222,// Font Primary (near-black)
+  $f2: #533D6B,// Font Headers (darker muted purple)
+  $c1: #ffffff,// Background Primary
+  $c2: #f5f0f8,// Background Secondary (very light purple tint)
+  $c3: #d9cde3,// Borders (light purple)
+  $c4: #7a6b8a,// Disabled (muted purple-grey)
+  $a1: #69A974,// link color (muted forest green — Wiki.js --fluo-green)
+  $a2: #587D5F,// link hover (sage green — Wiki.js --fern-green)
+  $a3: #8B6BA4,// h1-h2 hover (muted purple — Wiki.js --override)
+  $a4: #4d8a57,// link visited (darker green)
+);
+@use "extra";

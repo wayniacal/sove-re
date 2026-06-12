@@ -1,0 +1,74 @@
+{# Wiki section template — renders content + lists child pages #}
+{% extends "base.html" %}
+{%- import "macros/macros.html" as macros -%}
+
+{%- block seo %}
+  {{- super() }}
+  {%- if section.title %}
+    {%- set title = section.title %}
+  {%- else %}
+    {%- set title = config.title %}
+  {%- endif %}
+  {%- if section.description %}
+    {%- set description = section.description %}
+  {%- else %}
+    {%- set description = config.description %}
+  {%- endif %}
+{%- endblock seo %}
+
+{%- block content %}
+    <article>
+    <h1>{{ section.title }}</h1>
+    {% if section.description %}<p><em>{{ section.description }}</em></p>{% endif %}
+
+    {{ section.content | safe }}
+
+    {%- if section.subsections %}
+    <h2>Sections</h2>
+    <ul>
+    {%- for sub in section.subsections %}
+      {%- set sub_section = get_section(path=sub, metadata_only=true) %}
+      <li><a href="{{ sub_section.permalink | safe }}">{{ sub_section.title }}</a>
+        {%- if sub_section.description %} — {{ sub_section.description }}{% endif %}</li>
+    {%- endfor %}
+    </ul>
+    {%- endif %}
+
+    {%- if section.pages %}
+    <h2>Pages</h2>
+    <ul>
+    {%- for page in section.pages %}
+      <li><a href="{{ page.permalink | safe }}">{{ page.title }}</a>
+        {%- if page.description %} — {{ page.description }}{% endif %}</li>
+    {%- endfor %}
+    </ul>
+    {%- endif %}
+
+    </article>
+
+    {%- block toc %}
+    {%- if config.extra.toc | default(value=true) %}
+    {%- set toc = section.toc %}
+    {%- if toc %}
+    <div class="sblock">
+      <div class="blockdiv sticky">
+        <a class="b s150" href="#">Index</a>
+        {%- for h in toc %}
+        <div>
+          <a href="#{{h.id | safe}}">{{ h.title }}</a>
+        </div>
+        {%- if h.children %}
+        {%- for h2 in h.children %}
+        <div class="hpad">
+          <a href="#{{h2.id | safe}}"><small>- {{ h2.title }}</small></a>
+        </div>
+        {%- endfor %}
+        {%- endif %}
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endif %}
+    {%- endif %}
+    {%- endblock toc %}
+
+{%- endblock content %}

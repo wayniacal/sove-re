@@ -1,0 +1,37 @@
+{# Homepage — renders content + top-level navigation #}
+{% extends "base.html" %}
+{%- import "macros/macros.html" as macros -%}
+
+{%- block seo %}
+  {{- super() }}
+  {%- set title = config.title %}
+  {%- set description = config.description %}
+{%- endblock seo %}
+
+{%- block content %}
+    <article>
+
+    {{ section.content | safe }}
+
+    {%- if section.subsections %}
+    <h2>Browse</h2>
+    <ul>
+    {%- for sub in section.subsections %}
+      {%- set sub_section = get_section(path=sub, metadata_only=true) %}
+      <li><a href="{{ sub_section.permalink | safe }}">{{ sub_section.title }}</a>
+        {%- if sub_section.description %} — {{ sub_section.description }}{% endif %}</li>
+    {%- endfor %}
+    </ul>
+    {%- endif %}
+
+    {%- if section.pages %}
+    <ul>
+    {%- for page in section.pages %}
+      <li><a href="{{ page.permalink | safe }}">{{ page.title }}</a>
+        {%- if page.description %} — {{ page.description }}{% endif %}</li>
+    {%- endfor %}
+    </ul>
+    {%- endif %}
+
+    </article>
+{%- endblock content %}

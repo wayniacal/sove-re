@@ -16,6 +16,9 @@ Zola site (abridge theme) at https://sove.re. Search via pagefind.
 If `just` is not found: it's a mise shim; non-interactive shells need
 `export PATH="$HOME/.local/share/mise/shims:$PATH"` first.
 
+All code, comments, docs, and commit messages follow style.md. Its
+"Machine tells" section is a hard rule: none of those patterns ship.
+
 ## Invariants
 
 - `~/sites/sove-re/` is a deploy target. Never edit it by hand.

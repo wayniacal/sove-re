@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(just:*)",
+      "Bash(jj:*)",
+      "Bash(mise:*)",
+      "Bash(zola check:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && export PATH=\"$HOME/.local/share/mise/shims:$PATH\" && out=$(just check 2>&1) || { echo \"$out\" >&2; exit 2; }"
+          }
+        ]
+      }
+    ]
+  }
+}

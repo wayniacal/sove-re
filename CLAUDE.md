@@ -4,11 +4,17 @@ Zola site (abridge theme) at https://sove.re. Search via pagefind.
 
 ## Commands
 
-- `just check`: zola check
+- `just check`: zola check; runs automatically after every edit (hook)
+- `just fix`: no auto-fixers (exits 1)
+- `just test`: alias for check
 - `just build`: build.sh — zola build, fix abridge's stripped </head>
   (pagefind's parser needs it), then pagefind
-- `just ship`: build, then replace ~/sites/sove-re (the live root)
+- `just ship`: build, replace ~/sites/sove-re, then curl the live URL and
+  grep a sentinel — ship fails if the deploy didn't land
 - `just save "msg"`: jj checkpoint + push
+
+If `just` is not found: it's a mise shim; non-interactive shells need
+`export PATH="$HOME/.local/share/mise/shims:$PATH"` first.
 
 ## Invariants
 

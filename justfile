@@ -5,6 +5,11 @@ default: check
 check:
     zola check --skip-external-links
 
+fix:
+    @echo "no auto-fixers for a zola site" >&2; exit 1
+
+test: check
+
 # zola build + pagefind (build.sh also fixes abridge's stripped </head>,
 # which otherwise breaks pagefind's parser)
 build:
@@ -20,6 +25,7 @@ ship: build
     mkdir -p "$HOME/sites/sove-re"
     cp -a public/. "$HOME/sites/sove-re/"
     chmod -R o+rX "$HOME/sites/sove-re"
+    curl -sf https://sove.re | grep -q "sove.re"
     echo "live: https://sove.re"
 
 save msg="checkpoint":

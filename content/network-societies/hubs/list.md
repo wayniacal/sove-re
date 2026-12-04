@@ -27,7 +27,7 @@ Two nodes in Chiang Mai (one city, one mountain), operated by 4seas. Featured at
 
 ### Honduras
 
-#### [Vitalia.City](/Network-Societies/Hubs/Vitalia-City)
+#### [Vitalia.City](@/network-societies/pop-ups/_index.md#vitalia)
 Longevity-focused hub. Has already forked into two independent successors — an example of "forking as governance" working in practice.
 
 ## Additional Resources^1^

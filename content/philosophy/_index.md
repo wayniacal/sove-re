@@ -16,7 +16,7 @@ Network-society is fundamentally about improving and [defending human agency](@/
 Based on the thoughts out of [RadicalXChange].
 
 ## [Defensive Accelerationism](@/philosophy/dacc.md)
-As a response to effective accelerationism [e/acc](@/philosophy/eacc.md), which in turn was partly a criticism of [Effective Altruism](@/philosophy/ea.md), [Vitalik Buterin](/people/vitalik) coined the term d/acc, or defensive accelerationism.
+As a response to effective accelerationism [e/acc](@/philosophy/eacc.md), which in turn was partly a criticism of [Effective Altruism](@/philosophy/ea.md), [Vitalik Buterin](@/people/vitalik-buterin.md) coined the term d/acc, or defensive accelerationism.
 
 ## [Solar/Lunarpunk](@/philosophy/solarpunk.md)
 

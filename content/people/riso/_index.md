@@ -4,7 +4,7 @@ description = "b0y.eu"
 sort_by = "title"
 +++
 
-![monk_flying_saucer.png](/images/monk_flying_saucer.png)
+![monk_flying_saucer.png](/images/monk_flying_saucer.jpg)
 # about
 Riso has been contributing to open source software for close to two decades, and blockchain for over a decade. He drafted an arcthitecture for decentralized ETH staking infrastructure which later became [RocketPool](https://rocketpool.net). He attended his first ZuVillage in 2024 at Edge Lanna, and is looking forward to hosting cognitive sovereignity activities at Zuitzerland 2025.
 

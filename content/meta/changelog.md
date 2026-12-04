@@ -12,7 +12,7 @@ https://github.com/ha1ix/wiki.sove.re/commits/main/
 * I have not been keeping a good changelog.
 
 ## Nov 28, 2024
-* Created [Home](/home)
+* Created [Home](@/_index.md)
 * Added [License](/meta/License)
 
 # To read

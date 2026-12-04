@@ -38,7 +38,7 @@ Focus on building anonymous applications and services
 # Related Works
 - https://dark.fi/insights/lunarpunk-practice.html 
 - https://dark.fi/insights/memetic-warfare.html
-- See also this thorough [description, especially how it relates solarpunk](/philosophy/philosophy/lunarpunk/darkfi/cycle).
+- See also this thorough [description, especially how it relates solarpunk](@/philosophy/lunarpunk/darkfi/cycle.md).
 
 # Mirror
 via https://dark.fi/manifesto.html as of January 2025

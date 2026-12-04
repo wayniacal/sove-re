@@ -5,4 +5,4 @@ sort_by = "title"
 +++
 
 ## [Digital Nomading](@/misc/nomad.md)
-## [Funding/Grants](misc/grants)
+## [Funding/Grants](@/misc/grants.md)

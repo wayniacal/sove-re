@@ -101,7 +101,7 @@ In a December 2025 essay, [*Let a thousand societies bloom*](https://vitalik.eth
 - Emphasis on personal autonomy
 
 ## Notable Innovations
-- [Zupass](technology/software/zuzalu-city#technologies): Identity system using zero-knowledge proofs
+- [Zupass](@/technology/software/zuzalu-city.md#technologies): Identity system using zero-knowledge proofs
 - **Community Structure**: Blend of planned and bottom-up organization
 - **Dining**: Longevity-focused meal program based on Bryan Johnson's Blueprint
 
@@ -402,9 +402,9 @@ In a December 2025 essay, [*Let a thousand societies bloom*](https://vitalik.eth
     
 ## Expand</summary>
     
-  ![vitalik_explaining_zuzalu.png](/images/vitalik_explaining_zuzalu.png)
-  ![coordination_state_zuzalu_event_pic.png](/images/coordination_state_zuzalu_event_pic.png)
-  ![zuzalu_dashboard_screenshot.png](/images/zuzalu_dashboard_screenshot.png)
+  ![vitalik_explaining_zuzalu.png](/images/vitalik_explaining_zuzalu.jpg)
+  ![coordination_state_zuzalu_event_pic.png](/images/coordination_state_zuzalu_event_pic.jpg)
+  ![zuzalu_dashboard_screenshot.png](/images/zuzalu_dashboard_screenshot.jpg)
   ![zuzalu_schedule.jpeg](/images/zuzalu_schedule.jpeg)
   ![zuzalu_townhall_activation.png](/images/zuzalu_townhall_activation.png)
  </details>

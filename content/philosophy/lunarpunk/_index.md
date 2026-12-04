@@ -14,7 +14,7 @@ In addition to the solarpunk ideals, lunarpunk emphasizes:
 ## Individual sovereignity
      
    - While solarpunk is not collectivist to the detriment of the individual, lunarpunk makes this qualification explicit. Individual agency and liberty is paramount.
-     - To this end, individual privacy is lunarpunk requisite, and [programmable cryptography](technology/software/programmable-cryptography) is as fundamental as ecologically responsible technologies.
+     - To this end, individual privacy is lunarpunk requisite, and [programmable cryptography](@/technology/software/programmable-cryptography.md) is as fundamental as ecologically responsible technologies.
     	- Privacy for individuals, transparency for power structures. 
 ## Defense/Caution/Pragmatism
     

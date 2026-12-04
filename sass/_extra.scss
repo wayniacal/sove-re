@@ -41,3 +41,9 @@ blockquote {
   padding: 0.5em 1em;
   font-style: normal;
 }
+
+// A long bare URL is one unbreakable word and pushes a phone screen sideways.
+// Let it break, but only when it would otherwise overflow.
+article {
+  overflow-wrap: break-word;
+}

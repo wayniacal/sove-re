@@ -17,7 +17,7 @@ The "d" stands for defensive and has dual meaning. One meaning is we should acti
 
 # Notes
 The entire essay was published in a small printed booklet for Devcon7 attendees.
-![dacc_book.jpeg](/images/dacc_book.jpeg){width=200 height=400}
+<img src="/images/dacc_book.jpeg" alt="d/acc booklet" width="200">
 
 # See also
 - [Lunarpunk](@/philosophy/solarpunk.md#lunarpunk)

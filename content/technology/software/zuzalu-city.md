@@ -16,10 +16,10 @@ tags = ["zuzalu", "ethereum", "privacy", "technology"]
     
 ## Screenshots</summary>
     
-<img src="/zucast_screenshot.png" alt="zucast_screenshot.png" width="390"/>
-<img src="/zupass_screenshot.png" alt="zupass_screenshot.png" width="390"/>
-<img src="/zupoll_screenshot.png" alt="zupoll_screenshot.png" width="390"/>
-<img src="/zuzalu_stamp_screenshot.png" alt="zuzalu_stamp_screenshot.png" width="390"/>
+<img src="/images/zucast_screenshot.jpg" alt="zucast_screenshot.png" width="390"/>
+<img src="/images/zupass_screenshot.jpg" alt="zupass_screenshot.png" width="390"/>
+<img src="/images/zupoll_screenshot.jpg" alt="zupoll_screenshot.png" width="390"/>
+<img src="/images/zuzalu_stamp_screenshot.jpg" alt="zuzalu_stamp_screenshot.png" width="390"/>
   
 </details>
 

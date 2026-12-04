@@ -10,9 +10,9 @@ Ethereum is big and how much is necessary to cover in a network-societies wiki i
 # Stable coins
 ## Algorithmic
 ### Unpegged
-* [RAI](reflexer.finance)
+* [RAI](https://reflexer.finance)
 	- https://xcancel.com/reflexerfinance
-* [HAI](letsgethai.com)
+* [HAI](https://letsgethai.com)
 * https://mixbytes.io/blog/security-of-algorithmic-stablecoins
 # Token Bridges
 <a href="https://smolrefuel.com/?outboundChain=42220" target="_blank" rel="noopener noreferrer">SmolRefuel (Gassless Bridging)</a></li>

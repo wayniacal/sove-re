@@ -21,7 +21,7 @@ Like other "-punk" philosophies, solarpunk is a rebellion/protest movement. Spec
   - Focus on relationships and building instead of isolated comsumption, dynamic, diverse, flourishing human culture.
   - The means of production are decentralized, communities are bottom-up instead of top-down and infrastructure is much more local and human-centric.
 
-Because solarpunk believes that responsibly implementd technological progress is the path forward, it is essentially [accelerationist](philosophy/dacc#accelerationism)
+Because solarpunk believes that responsibly implementd technological progress is the path forward, it is essentially [accelerationist](@/philosophy/dacc.md#accelerationism)
 
 ## Aesthetic
 
@@ -31,7 +31,11 @@ Solarpunk has a strong visual aesthetic, often showing walkable cities, small, d
 
 A video called Dear Alice that went viral for its depiction of a solar punk lifestyle. Notice the abundance of technology, community, and integration with the natural environment. *Note: this was originally a yogurt ad, but [this version](https://www.youtube.com/watch?v=UqJJktxCY9U) has been decommodified*.
 
-# Lunarpunk
+## See More
 
-Solarpunk x Cypherpunk = [[Lunarpunk]](/philosophy/lunarpunk).
+- [Sunbeam City](https://sunbeam.city)
+
+## Lunarpunk
+
+Solarpunk x Cypherpunk = [Lunarpunk](@/philosophy/lunarpunk/_index.md).
 For a thorough comparison to solarpunk see [Lunarpunk and the Dark Side of the Cycle](@/philosophy/lunarpunk/_index.md#lunarpunk-and-the-dark-side-of-the-cycle).

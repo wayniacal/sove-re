@@ -11,7 +11,7 @@ Timour Kosters co-organized [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.m
 - X: [@timourxyz](https://x.com/timourxyz)
 
 Timour at Zuzalu, 2023.
-![timour_deejaying.png](/images/timour_deejaying.png)
+![timour_deejaying.png](/images/timour_deejaying.jpg)
 
 # See Also
 - [Edge City](@/network-societies/pop-ups/edge-city.md)

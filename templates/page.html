@@ -1,0 +1,8 @@
+{#- The theme's page.html, plus an edit link at the end of the article. It
+    sits in comments_body, the theme's hook inside <article> after the body;
+    comments are off (comment_system = "none"), so nothing else uses it. #}
+{% extends "abridge/templates/page.html" %}
+{%- block comments_body %}
+    {%- set edit_path = page.relative_path %}
+    {%- include "partials/edit_link.html" %}
+{%- endblock comments_body %}

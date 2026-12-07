@@ -1,0 +1,6 @@
+{#- "Edit this page on GitHub": opens the page's markdown in GitHub's editor.
+    The caller sets edit_path to the file's path under content/. The repo is
+    config.extra.github, the same one the footer icon links to. #}
+{%- if edit_path and config.extra.github %}
+    <p class="s90"><a href="https://github.com/{{ config.extra.github }}/edit/main/content/{{ edit_path }}" target="_blank" rel="noopener">Edit this page on GitHub</a></p>
+{%- endif %}

@@ -77,7 +77,7 @@ seo = true
 # Social links
 feed = true
 mastodon = "https://grange.la/@b0y"
-github = "ha1ix/wiki.sove.re"
+github = "wayniacal/sove-re"
 
 # Resource config
 uglyurls = false

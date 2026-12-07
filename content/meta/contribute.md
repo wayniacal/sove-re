@@ -10,7 +10,7 @@ Contributions follow standard git practices. It requires a github account, some 
 
 Every pag has an "Edit on Github" button.
 
-Git repo: https://github.com/ha1ix/wiki.sove.re
+Git repo: https://github.com/wayniacal/sove-re
 
 ## Formatting Guidelines
 **Links are case sensitive, please title all new pages in lower case.**

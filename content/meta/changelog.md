@@ -6,7 +6,7 @@ date = 2024-12-10
 tags = ["meta"]
 +++
 
-https://github.com/ha1ix/wiki.sove.re/commits/main/
+https://github.com/wayniacal/sove-re/commits/main/
 
 ### Dec 9, 2024
 * I have not been keeping a good changelog.

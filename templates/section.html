@@ -44,6 +44,8 @@
     </ul>
     {%- endif %}
 
+    {%- set edit_path = section.relative_path %}
+    {%- include "partials/edit_link.html" %}
     </article>
 
     {%- block toc %}

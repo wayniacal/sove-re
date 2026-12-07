@@ -8,13 +8,13 @@ tags = ["zuzalu", "ethereum", "privacy", "technology"]
 
 * "Zuzalu.city is a decentralised open-source operating system that connects users to interoperable Ethereum ecosystem applications for innovating their communities."
 
-# Technologies
+## Technologies
 * [Zupass](https://zupass.org/) has been used as a login/identity provider for multiple ZuVillages.
-* [Zupoll](https://zupoll.org/) for polling.
+* [Zupoll](https://web.archive.org/web/20251228095512/https://zupoll.org/) (archived) for polling.
 <details>
   <summary>
     
-## Screenshots</summary>
+### Screenshots</summary>
     
 <img src="/images/zucast_screenshot.jpg" alt="zucast_screenshot.png" width="390"/>
 <img src="/images/zupass_screenshot.jpg" alt="zupass_screenshot.png" width="390"/>
@@ -23,13 +23,13 @@ tags = ["zuzalu", "ethereum", "privacy", "technology"]
   
 </details>
 
-# via [Zupass.city](https://zuzalu.gitbook.io/zuzalu-beta-docs/welcome/zuzalu.city-vision-and-mission/2024-roadmap)
+## via [Zupass.city](https://zuzalu.gitbook.io/zuzalu-beta-docs/welcome/zuzalu.city-vision-and-mission/2024-roadmap)
 Reproduced here verbatim for posterity and because they reflect a good deal of the network-societies ethos.
-## Principles
+### Principles
 
 Our mission for Zuzalu.city revolves around five key principles: privacy, ease-of-use, modularity, composability and interoperability. 
 
-### Definitions of Principles
+#### Definitions of Principles
 
 **Privacy** - We ensure user data is private and in the control of users. We use ZKPs and encryption to maintain privacy and provide the option for users to store data on Ceramic for full control.
 
@@ -40,7 +40,7 @@ Our mission for Zuzalu.city revolves around five key principles: privacy, ease-o
 **Composability** - We design with the ability to integrate a combination of various modules or primitives, creating a customizable system for all users.
 
 **Interoperability** - Integrations and native features share data via Ceramic and processes via smart contracts, allowing applications to interact and exchange data seamlessly.
-## Alignment
+### Alignment
 * Open global participation: anyone in the world should be able to participate as a user, observer or developer, on a maximally equal footing. Participation should be permissionless.
 
 * Decentralization: minimize the dependence of an application on any one single actor. In particular, an application should continue working even if its core developers disappear forever.
@@ -54,12 +54,12 @@ Our mission for Zuzalu.city revolves around five key principles: privacy, ease-o
 
 * Cooperative mindset: even while competing, projects within the ecosystem cooperate on shared software libraries, research, security, community building and other areas that are commonly valuable to them. Projects try to be positive-sum, both with each other and with the wider world.
 
-## History 
+### History 
 Zuzalu.city was launched and tested as a permission-less shared calendar for all participants to self-organize programme in Montenegro in 2023 at Zuzalu, a 2-month experiment bringing together over 700 innovators including Ethereum researchers and developers, AI, longevity and biotech, European rationalists, and "tribes of the meta". In 2024, we entered the "Open Frontier" phase, focusing on creating a shared community-driven OS for technical project coordination and integration.
 
 
 
-### 2024 Objectives & Tracks
+#### 2024 Objectives & Tracks
 
 We are building a decentralized operating system with open-source tools open for all communities to use for online and offline coordination, innovation, interoperability, and forking.
 
@@ -67,7 +67,7 @@ We are establishing a coordination system for builders of independent projects t
 
 We are supporting emerging temporary and permanent crypto city movements and projects, recognizing the unique opportunity and need for these projects to communicate and coordinate using decentralized and privacy-first technology.
 
-#### Development Base
+##### Development Base
 
 • Establish a base team to initiate the groundwork and basic community experience for Zuzalu.city.
 
@@ -75,7 +75,7 @@ We are supporting emerging temporary and permanent crypto city movements and pro
 
 • Adopt an iterative approach for Zuzalu.city, focusing on improving and adding necessary functionality.
 
-#### 2024 Featured Features
+##### 2024 Featured Features
 
 • ZK-NFT ticketing with client-side proofs ✅
 
@@ -98,5 +98,5 @@ We are supporting emerging temporary and permanent crypto city movements and pro
 • On-Chain Lotteries for ticketing and special events funding ✅
 
 
-# Links
+## Links
 * [Zuzalu.city](https://zuzalu.city)

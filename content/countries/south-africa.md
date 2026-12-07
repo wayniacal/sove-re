@@ -1,5 +1,6 @@
 +++
 title = "South Africa"
+description = "nomad notes on South Africa, mostly Cape Town"
 date = 2024-12-01
 [taxonomies]
 tags = ["nomad", "country"]

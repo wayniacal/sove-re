@@ -8,7 +8,7 @@ tags = ["ethereum", "zuzalu", "people"]
 
 Vitalik Buterin is the founder of [Ethereum](@/technology/software/ethereum.md) and the initiator of [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.md) (Montenegro, 2023). His writing is the primary intellectual thread connecting this wiki's major topics: network states, pop-up cities, d/acc, programmable cryptography, and decentralized governance.
 
-# Writings relevant to this wiki
+## Writings relevant to this wiki
 
 - **[Crypto Cities](@/network-societies/crypto-cities-vb.md)** (2021) — explores blockchain integration into local governance; precursor to Zuzalu thinking
 - **[Network States review](https://vitalik.eth.limo/general/2022/07/13/networkstates.html)** (2022) — response to Balaji Srinivasan's book
@@ -18,7 +18,7 @@ Vitalik Buterin is the founder of [Ethereum](@/technology/software/ethereum.md) 
 
 His blog is at [vitalik.eth.limo](https://vitalik.eth.limo).
 
-# See also
+## See also
 
 - [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.md)
 - [d/acc](@/philosophy/dacc.md)

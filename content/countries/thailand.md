@@ -1,5 +1,6 @@
 +++
 title = "Thailand"
+description = "nomad notes on Thailand: Koh Tao, Koh Phangan, diving and healthcare"
 date = 2024-12-01
 [taxonomies]
 tags = ["nomad", "country", "visa"]

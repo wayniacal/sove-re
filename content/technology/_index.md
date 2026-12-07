@@ -4,8 +4,6 @@ description = "Technology for human flourishing"
 sort_by = "title"
 +++
 
-*[Discussion](https://forum.sove.re/category/6/technology)*
-
 Network-society is fundamentally about improving and [defending human agency](@/philosophy/dacc.md). The path toward a world that is the most accommodating to this and other human values requires new technology. These technologies foster sovereignity, coordination, transparency, and governance. These are the foundations of liberty and freedom to pursue human flourishing in its many personal forms. We break these technologies into thre categories:
 
 ## [Software](@/technology/software/_index.md)

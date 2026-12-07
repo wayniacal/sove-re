@@ -19,8 +19,8 @@ Movement criticized for oversimplifying complex technological/social issues and 
 
 ## Learn More
 
-- [@BasedBeffJezos](https://twitter.com/basedbeffJezos) - Prominent e/acc voice on X/Twitter
-- [e/acc Manifesto](https://effectiveaccelerationism.substack.com/p/what-is-eacc) - Written by Beff Jezos
+- [@BasedBeffJezos](https://x.com/beffjezos) - Prominent e/acc voice on X/Twitter
+- [e/acc Manifesto](https://beff.substack.com/p/notes-on-eacc-principles-and-tenets) - Written by Beff Jezos
 - [Effective Accelerationism Discord](https://discord.gg/eacc) - Main community hub
 - [Manifold Markets](https://manifold.markets/group/eacc) - e/acc prediction markets
 

@@ -13,6 +13,6 @@ Timour Kosters co-organized [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.m
 Timour at Zuzalu, 2023.
 ![timour_deejaying.png](/images/timour_deejaying.jpg)
 
-# See Also
+## See Also
 - [Edge City](@/network-societies/pop-ups/edge-city.md)
 - [Janine Leger](@/people/janine-leger.md)

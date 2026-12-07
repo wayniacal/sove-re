@@ -10,11 +10,11 @@ Gitcoin is the primary implementation of [Quadratic Funding](@/technology/softwa
 
 Many projects in the ZuVillage and network-state ecosystem have been funded through Gitcoin Grants rounds, making it a significant piece of the financial infrastructure underlying this community.
 
-# Links
+## Links
 
 - [gitcoin.co](https://gitcoin.co)
 
-# See Also
+## See Also
 
 - [Quadratic Funding](@/technology/software/quadratic-funding.md)
 - [ECF Pensieve](@/technology/software/ecf-pensieve.md)

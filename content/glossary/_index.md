@@ -6,7 +6,7 @@ sort_by = "title"
 
 Lots of words and concepts, changing all the time and some of them don't even have a static meaning at all.
 
-# Words
+## Words
 
 - **Charter city** - An autonomous urban area authorized to establish its own governance framework and implement independent policies
 - **Digital Nomad**: someone who travels while working remotely (usually from their laptop).

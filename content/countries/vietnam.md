@@ -1,5 +1,6 @@
 +++
 title = "Vietnam"
+description = "nomad notes on Vietnam: Da Nang, Hoi An and where to stay"
 date = 2024-12-01
 [taxonomies]
 tags = ["nomad", "country", "visa"]

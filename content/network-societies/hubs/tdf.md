@@ -34,8 +34,5 @@ tags = ["coliving", "sustainability", "hubs", "dao"]
 - Makerspace
 - Makerspace & workshop
 
-# Documents
-[Pink Paper](https://docs.sove.re/drive/#/2/drive/view/u+ZTeulH7S28Vcyi1iQkGai0nS3TQolLOrz7gZ7WABc/)
-
-# Links
+## Links
 https://www.traditionaldreamfactory.com/

@@ -1,5 +1,6 @@
 +++
 title = "ethereum"
+description = "the parts of Ethereum that matter to network societies, starting with stablecoins"
 date = 2025-01-23
 [taxonomies]
 tags = ["ethereum", "technology"]
@@ -7,14 +8,14 @@ tags = ["ethereum", "technology"]
 
 Ethereum is big and how much is necessary to cover in a network-societies wiki is debateable. Still, Ethereum provides super important infrastructure for decentralized software.
 
-# Stable coins
-## Algorithmic
-### Unpegged
+## Stable coins
+### Algorithmic
+#### Unpegged
 * [RAI](https://reflexer.finance)
 	- https://xcancel.com/reflexerfinance
 * [HAI](https://letsgethai.com)
 * https://mixbytes.io/blog/security-of-algorithmic-stablecoins
-# Token Bridges
+## Token Bridges
 <a href="https://smolrefuel.com/?outboundChain=42220" target="_blank" rel="noopener noreferrer">SmolRefuel (Gassless Bridging)</a></li>
 <li><a href="https://v2.app.squidrouter.com/" target="_blank" rel="noopener noreferrer">Squid Router V2</a></li>
 <li><a href="https://www.portalbridge.com/#/transfer" target="_blank" rel="noopener noreferrer">Portal (Wormhole)</a></li>

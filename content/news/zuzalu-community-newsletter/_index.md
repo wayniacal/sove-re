@@ -1,5 +1,6 @@
 +++
 title = "Zuzalu Community Newsletter"
+description = "a mirror of the Zuzalu community newsletter"
 sort_by = "title"
 +++
 

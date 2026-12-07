@@ -12,9 +12,9 @@ ZuZone is the connective layer for the Zuzalu ecosystem — "a shared home where
 
 The primary technical output so far is the **zuletter**: a community newsletter built as a GitHub-native, fully auditable system with no proprietary servers or databases — data lives in GitHub Issues and Markdown files, the UI is a Next.js app on Vercel.
 
-# Projects
+## Projects
 
-## Zuletter
+### Zuletter
 
 A community newsletter POC for the Zuzalu ecosystem. Key properties:
 - **Data**: GitHub Issues and Markdown files — fully public and auditable
@@ -22,14 +22,14 @@ A community newsletter POC for the Zuzalu ecosystem. Key properties:
 - **Writes**: Redirect to GitHub's native flows — no custom auth
 - February 2026 issue published with scrapbook collage layout
 
-# Links
+## Links
 
 - [zuzone.org](https://zuzone.org)
 - [zuletter.vercel.app](https://zuletter.vercel.app)
 - [GitHub: vrnvrn/zu](https://github.com/vrnvrn/zu)
 - Contact: hi@zuzone.org
 
-# See Also
+## See Also
 
 - [ZuVillage](@/network-societies/pop-ups/zuvillage.md)
 - [Zuzalu.city](@/technology/software/zuzalu-city.md)

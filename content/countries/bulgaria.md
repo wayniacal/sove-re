@@ -1,5 +1,6 @@
 +++
 title = "Bulgaria"
+description = "nomad notes on Bulgaria, mostly Bansko"
 date = 2024-12-01
 [taxonomies]
 tags = ["nomad", "country"]

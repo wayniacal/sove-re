@@ -8,14 +8,14 @@ tags = ["meta"]
 
 https://github.com/ha1ix/wiki.sove.re/commits/main/
 
-## Dec 9, 2024
+### Dec 9, 2024
 * I have not been keeping a good changelog.
 
-## Nov 28, 2024
+### Nov 28, 2024
 * Created [Home](@/_index.md)
-* Added [License](/meta/License)
+* Added [License](@/meta/license.md)
 
-# To read
+## To read
 https://flame-spice-8c2.notion.site/Regen-Library-c3ca587347594684b3b744bcb0c9f2f0
 
 https://flame-spice-8c2.notion.site/541db3612e014be09a66dcf6e1b320ad?v=dade666a5b734a0ea22e44ed17847568

@@ -8,13 +8,13 @@ tags = ["network societies", "zuzalu", "governance", "vitalik buterin"]
 
 source: https://vitalik.eth.limo/general/2025/12/17/societies.html
 
-# Overview
+## Overview
 
 *Let a Thousand Societies Bloom* (December 2025) is Vitalik Buterin's most detailed essay on the network societies space since his 2022 review of Balaji's *The Network State*. Written after two years of real-world experimentation — Zuzalu, ZuConnect, the Chiang Mai Archipelago, and many independent spinoffs — it moves from theory to a concrete framework for what these communities could become.
 
 The essay names four interconnected entity types: **Tribes**, **Hubs**, **Zones**, and **The Archipelago**. Together these are meant to form a new layer of intermediate institutions between individuals and nation-states.
 
-# Intellectual Lineage
+## Intellectual Lineage
 
 Vitalik lists the prior traditions feeding into this movement:
 
@@ -27,7 +27,7 @@ Vitalik lists the prior traditions feeding into this movement:
 - Bhutan's [Gelephu Mindfulness City](https://gmc.bt/)
 - Freetown Christiania, Walt Disney's EPCOT
 
-# What We Learned From Zuzalu
+## What We Learned From Zuzalu
 
 The essay draws practical lessons from the original 2023 experiment:
 
@@ -43,9 +43,9 @@ The essay draws practical lessons from the original 2023 experiment:
 - Without legal staying power, governance experiments are limited to "forking" (someone unhappy can just start a new popup).
 - Risk of regression: over time, popups trend shorter, smaller, and more generic, approaching ordinary conferences.
 
-# Framework
+## Framework
 
-## Tribes
+### Tribes
 
 The central new concept. A tribe is a 21st-century intermediate institution organized around **culture** — not geography, ethnicity, or religion. Tribes address the "atomistic yet authoritarian" critique of modern society: we have individuals and states, with too little in between.
 
@@ -53,7 +53,7 @@ Tribes differ from corporations (profit motive homogenizes) and social media (sc
 
 Key function: **cultural innovation**. Tribes experiment with norms, rituals, aesthetics, diets, governance — and successful experiments spread through the Archipelago.
 
-## Hubs
+### Hubs
 
 Permanent physical nodes — as opposed to popups, which move or dissolve. Examples mentioned:
 
@@ -67,7 +67,7 @@ Hubs provide what popups cannot: long-term residency, stable infrastructure, the
 
 [Edge City](@/network-societies/pop-ups/edge-city.md) is noted as having "perfected a pipeline" for running popups and being cash-flow-positive — a model for sustainability.
 
-## Zones
+### Zones
 
 Legal governance experiments: regions where a host country grants special regulatory conditions to attract innovation. Vitalik's proposed policy palette includes:
 
@@ -77,13 +77,13 @@ Legal governance experiments: regions where a host country grants special regula
 
 The question of why countries would host zones: economic development, prestige, tax revenue, technology transfer.
 
-## The Archipelago
+### The Archipelago
 
 The connected network of Tribes + Hubs + Zones, loosely coordinated across geography. Each node maintains its distinctiveness; the network provides mutual support, shared tools, and cross-pollination.
 
 This is the long-term vision: not a single new city or country, but a distributed layer of culturally specific, experimentally rich communities that remain legible to each other.
 
-# Relation to Existing Concepts
+## Relation to Existing Concepts
 
 | Concept | Relationship |
 |---|---|
@@ -93,7 +93,7 @@ This is the long-term vision: not a single new city or country, but a distribute
 | [Phyles](@/philosophy/phyles.md) | Historical precursor to Tribes |
 | [Network State](@/network-societies/network-states-vb.md) | Related tradition; Vitalik's approach is more pluralistic and less sovereignty-focused |
 
-# See Also
+## See Also
 
 - [Why I Built Zuzalu](@/network-societies/pop-ups/zuzalu/why-vb.md)
 - [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.md)

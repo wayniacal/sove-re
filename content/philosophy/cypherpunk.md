@@ -12,5 +12,5 @@ Many people continue to call themselves cypherpunks, protesting a world increasi
 
 Cypherpunks are fundamentally libertarian, believing individuals have a right to communicate and transact with others in a way that cannot be interfered with by third parties.
 
-# See also
+## See also
 - [Programmable Cryptography](@/technology/software/programmable-cryptography.md)

@@ -6,32 +6,32 @@ date = 2025-01-20
 tags = ["lunarpunk", "dao", "privacy", "cypherpunk"]
 +++
 
-## Core Principles
+### Core Principles
 Information asymmetry: transparency for power, privacy for people
 Resistance against surveillance state and financial control
 Defense of cryptographic privacy tools and DeFi
-## State Hypocrisy
+### State Hypocrisy
 Claims crypto enables crime while enabling larger-scale crimes
 Maintains control through financial surveillance
 Uses economic warfare against dissent
 Persecutes privacy advocates (Assange, Ulbricht)
-## LunarDAO's Vision
+### LunarDAO's Vision
 Creates infrastructure for autonomous societies
 Invests in privacy projects and anonymity tools
 Builds self-sustaining ecosystem outside state control
 Promotes education and knowledge sharing
-## Lunarpunk Philosophy
+### Lunarpunk Philosophy
 Forms communities rather than focusing on individual liberty
 Uses zero-knowledge cryptography for collective protection
 Builds parallel confederated societies
 Emphasizes self-defense and autonomy
-## Historical Context
+### Historical Context
 Continues legacy of cypherpunk movement
 Draws from historical resistance movements
 Fights against state monopoly on technology
 Creates sanctuary in "moonlit forests of encryption"
 
-# Mirror
+## Mirror
 
 [LunarDAO Manifesto](https://wiki.lunardao.net/) as of Jan 2025
 
@@ -84,11 +84,11 @@ Decentralized, private and anonymous networks are fundamental for communities to
 
 The aims of LunarDAO are:
 
-    Enable parallel confederated societies that are diverse and autonomous but mutually protect each other against central authority.
+Enable parallel confederated societies that are diverse and autonomous but mutually protect each other against central authority.
 
-    Learn, educate, share knowledge. Education is fundamental in our struggle for free life, autonomy, and community.
+Learn, educate, share knowledge. Education is fundamental in our struggle for free life, autonomy, and community.
 
-    Develop infrastructure for economy and politics beyond the state, that is uncensorable, sovereign and anonymous. Expand the dark forest.
+Develop infrastructure for economy and politics beyond the state, that is uncensorable, sovereign and anonymous. Expand the dark forest.
 
 LunarDAO invests in privacy projects and anonymity-oriented tooling for the lunarpunk society. By prioritizing technical excellence, practicality and an uncompromising philosophy of freedom it creates value building towards a self-sustaining antifragile ecosystem. We believe that lunarpunk is not something distant. It is available to anyone who is ready to make a choice: to let nation-states control our lives or to join the fight for freedom.
 

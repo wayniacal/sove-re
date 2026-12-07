@@ -2,6 +2,8 @@
 title = "Docs"
 description = "encrypted collaborative documents"
 date = 2024-12-09
+# The service this page points to is gone; hidden until it returns.
+draft = true
 [taxonomies]
 tags = ["privacy", "tools"]
 +++

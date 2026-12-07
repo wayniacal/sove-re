@@ -10,8 +10,7 @@ fix:
 
 test: check
 
-# zola build + pagefind (build.sh also fixes abridge's stripped </head>,
-# which otherwise breaks pagefind's parser)
+# zola build; search is the theme's elasticlunr index, built by zola
 build:
     ./build.sh
 

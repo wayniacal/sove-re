@@ -1,5 +1,6 @@
 +++
 title = "Zuzalu Community Newsletter: 2024 Retrospective"
+description = "highlights of 2024 in the Zuzalu ecosystem and upcoming events"
 date = 2025-01-15
 [taxonomies]
 tags = ["zuzalu", "pop-up cities"]
@@ -60,20 +61,20 @@ Zuitzerland 2025 will be focused on seeding long-term communities and bringing Z
 Reflections
 What is a recent technological or scientific advancement that excited you and why?
 
-    Binius, finally completed my blog post on it! https://0xmilica.com/post/binius/
-    I recently learned that baths in Japan have a "reheat" function so you can stay nice and cozy while u soak for hours without needing to add hot water and overflow. Revolutionary
+- Binius, finally completed my blog post on it! https://0xmilica.com/post/binius/
+- I recently learned that baths in Japan have a "reheat" function so you can stay nice and cozy while u soak for hours without needing to add hot water and overflow. Revolutionary
 
 
 What are your hopes for Zuzalu in 2025?
 
-    I would like to see all of us in Montenegro again, where it all started :)
-    More 6+ week events. More property purchases. More love
+- I would like to see all of us in Montenegro again, where it all started :)
+- More 6+ week events. More property purchases. More love
 
 
 Anything else? 
 
-    Sending love to my Zuzalu people <3
-    We are in the process of closing on 2 more houses in the network bringing the total to 4 by end of 2024. If you're interested in buying a house and joining our village then contact the Pirate King.
+- Sending love to my Zuzalu people <3
+- We are in the process of closing on 2 more houses in the network bringing the total to 4 by end of 2024. If you're interested in buying a house and joining our village then contact the Pirate King.
 
 
 
@@ -91,8 +92,8 @@ December Zuzalu Software Townhall: Blog & Audio Recording
 
 Ecosystem TG Channel Roll Call
 
-    Zuzalu Catalog by 4Seas
-    Popup City Updates by Chance
+- Zuzalu Catalog by 4Seas
+- Popup City Updates by Chance
 
 
 Note: The "Zuzalu Official Announcements" channel from Montenegro (at least on my end) has no link for newcomers to subscribe to. Also worth considering a more open forum for sharing announcements in the new year.
@@ -100,18 +101,18 @@ Note: The "Zuzalu Official Announcements" channel from Montenegro (at least on m
 
 Upcoming Events
 
-    Luma calendar - Subscribe for Townhalls and add your own events
-    Vitalia Forever 2025 (January 6 - March 3, 2025)
-    Zu-Grama (January 5 - February 16, 2025)
-    ZK Village (February 16 - March 2, 2025)
-    Crecimiento (March 2025)
-    ARC Austin (March 2025)
-    Ipê Village (April 22, 2025 - May 22, 2025)
-    Zuitzerland (May 1, 2025 - June 16, 2025)
-    ZuCity Detroit (May 2025)
-    ZuAfrique (May 2025)
-    Edge Esmeralda 2 (May 24, 2025 - June 21, 2025)
-    ZuCity Japan (September 2025)
+- Luma calendar - Subscribe for Townhalls and add your own events
+- Vitalia Forever 2025 (January 6 - March 3, 2025)
+- Zu-Grama (January 5 - February 16, 2025)
+- ZK Village (February 16 - March 2, 2025)
+- Crecimiento (March 2025)
+- ARC Austin (March 2025)
+- Ipê Village (April 22, 2025 - May 22, 2025)
+- Zuitzerland (May 1, 2025 - June 16, 2025)
+- ZuCity Detroit (May 2025)
+- ZuAfrique (May 2025)
+- Edge Esmeralda 2 (May 24, 2025 - June 21, 2025)
+- ZuCity Japan (September 2025)
 
 Also check out netso villages, a "Nomad's list for Popups" created by Chance at ZuThailand!
 

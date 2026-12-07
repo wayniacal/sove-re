@@ -6,7 +6,7 @@ date = 2024-12-09
 tags = ["nomad", "coliving"]
 +++
 
-Digital Nomad Communities (replicated from [Agartha](https://agarthamap.notion.site/Additional-Resources-43fff14ef15b45058ae6fd79178f990e) 2/12/24). These projects have not been researched independently.
+Digital Nomad Communities (replicated from [Agartha](https://www.agartha.one/) 2/12/24). These projects have not been researched independently.
 - WifiTribe
 - Nomadlist
 - Outsite — https://www.outsite.co/

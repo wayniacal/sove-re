@@ -1,5 +1,6 @@
 +++
 title = "DarkFi Manifesto"
+description = "a summary of DarkFi's lunarpunk manifesto on privacy and going dark"
 sort_by = "title"
 +++
 
@@ -7,40 +8,40 @@ Dark.fi is building (and has launched) impressive highly privacy-centric infrast
 
 
 
-# Summary
-## The Going Dark Problem (2013)
+## Summary
+### The Going Dark Problem (2013)
 FBI warned about encryption creating zones impenetrable to law enforcement
 DarkFi embraces this as positive for democracy
-## Core Issues
+### Core Issues
 State surveillance and control increasing
 Tech companies building digital surveillance systems
 CBDCs and social credit systems threaten freedom
-## DarkFi's Solution
+### DarkFi's Solution
 Democratic economic experiment using DAOs and DeFi
 Uses zero-knowledge proofs for anonymous smart contracts
 Multi-chain interoperable platform for dark applications
-## Key Technologies
+### Key Technologies
 Tokenization to create economic networks
 DAOs for community governance
 Zero-knowledge proofs enabling anonymous operations
 Multi-chain architecture
-## Vision
+### Vision
 Split between regulated crypto (RegFi) and underground crypto (DarkFi)
 Creating parallel societies free from external coercion
 Using crypto-anarchy and privacy tech to enable economic freedom
 Community-driven rather than corporate structure
-## Status
+### Status
 Operational testnet
 Open source (github.com/darkrenaissance/darkfi)
 Regular developer meetings
 Focus on building anonymous applications and services
 
-# Related Works
+## Related Works
 - https://dark.fi/insights/lunarpunk-practice.html 
 - https://dark.fi/insights/memetic-warfare.html
 - See also this thorough [description, especially how it relates solarpunk](@/philosophy/lunarpunk/darkfi/cycle.md).
 
-# Mirror
+## Mirror
 via https://dark.fi/manifesto.html as of January 2025
 
 It's 2013. The director of the FBI gives a speech titled The Going Dark Problem. Solemnly he warns of an emerging crisis within law enforcement. Since the Snowden disclosures, increasing public awareness of surveillance has encouraged the wide ranging use of encryption technologies – what he calls the tech tool of choice for criminals.

@@ -15,37 +15,35 @@ They have three "impact areas:"
 Edge City is part of the [ZuVillage](@/network-societies/pop-ups/zuvillage.md) lineage of pop-ups, with co-founder Janine Leger also organizing the original [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.md).
 
 In his December 2025 essay [*Let a thousand societies bloom*](https://vitalik.eth.limo/general/2025/12/17/societies.html), Vitalik Buterin wrote: *"One of the Zu spinoffs, Edge City, has perfected a pipeline of organizing them, and I have heard that they are at this point a cash-flow-positive business."*
-# Past Pop-Ups
-## 2024
-## Edge Denver 
+## Past Pop-Ups
+### 2024
+### Edge Denver 
 * Week-long gathering during ETHDenver [Feb 26th - March 3rd]. 
 * [via edgecity.live](https://edgecity.notion.site/Edge-City-Denver-0ce40f712d004c909e3d0b2a64718c36?pvs=74)
 
-### Esmerelda
+#### Esmerelda
 * A one-month village in Northern California in June [June 2nd - June 29th].
 * https://edgeesmeralda.com/2024
 * Now the site of a permanent [Hub](@/network-societies/hubs/_index.md).
 
-### Crecimento
+#### Crecimento
 * A one-month village in Argentina in August. [Aug 6th - Sep 6th]
 * https://aleph.crecimiento.build/
 
-### Lanna
+#### Lanna
 * A village in Thailand [Oct 10th - Nov 10th]. 
 * https://www.edgecity.live/lanna
 
-# 2025 Timeline
-[Sove.re discussion.](https://forum.sove.re/topic/31/edge-city-2025-timeline)
-
+## 2025 Timeline
 ![edge_2025_timeline.jpg](/images/edge_2025_timeline.jpg)
-# Future Locations
+## Future Locations
 There was an interesting discussion at Edge Lanna 2024 about scouting future locations ([slides here](https://docs.google.com/presentation/d/1ITC7uw5MFZFz7JBJ6SjES1GCU-X_hfQHxyYThB57CsU/edit#slide=id.p)). Most of the locations were not on the slides, but are reproduced below along with the criteria to consider for a future location.
 
 
 <details>
 <summary>
   
-## Strategy
+### Strategy
 </summary>
 
 * Goal: grow a high quality, interesting diverse network with steady momentum
@@ -72,7 +70,7 @@ There was an interesting discussion at Edge Lanna 2024 about scouting future loc
 <details>
 <summary>
 
-## Possibilities
+### Possibilities
 </summary>
   
 These were tossed out by attendees of the meeting.
@@ -96,7 +94,7 @@ These were tossed out by attendees of the meeting.
   </details>
 
 
-# Links
+## Links
 * https://www.edgecity.live/
 * Twitter
     * https://xcancel.com/joinedgecity

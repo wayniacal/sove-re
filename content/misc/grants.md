@@ -1,5 +1,6 @@
 +++
 title = "Grants"
+description = "funding mechanisms and grant programs for public goods"
 date = 2024-12-10
 [taxonomies]
 tags = ["quadratic funding", "ethereum", "grants"]
@@ -9,7 +10,7 @@ tags = ["quadratic funding", "ethereum", "grants"]
 - [Gitcoin](@/technology/software/gitcoin.md) — primary QF implementation for Ethereum public goods.
 - [ECF Pensieve](@/technology/software/ecf-pensieve.md) — Ethereum Community Fund's permissionless grant platform. Scores projects on transparency and accountability; includes a ZuVillage-specific grant round.
 
-# Some Grants compiled by [Agartha](https://flame-spice-8c2.notion.site/GRANTS-779361aa5feb4db6977280c820410e8c)
+## Some Grants compiled by [Agartha](https://flame-spice-8c2.notion.site/GRANTS-779361aa5feb4db6977280c820410e8c)
 - **Mask Protocol**
 - **Komorebi** - https://twitter.com/KomorebiFund - women in web3
 - **Artizen** - https://www.artizen.fund/ - Application

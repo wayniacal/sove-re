@@ -10,7 +10,7 @@ E. Glen Weyl is an economist and co-author of two works directly relevant to thi
 
 He founded [RadicalxChange](https://radicalxchange.org), a foundation exploring new mechanisms for democratic coordination and market design.
 
-# See Also
+## See Also
 
 - [Quadratic Funding](@/technology/software/quadratic-funding.md)
 - [Pluralism](@/philosophy/pluralism.md)

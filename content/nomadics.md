@@ -1,5 +1,6 @@
 +++
 title = "Nomadics"
+description = "cross-country advice for digital nomads, from community digests"
 date = 2024-12-01
 [taxonomies]
 tags = ["nomad", "travel"]

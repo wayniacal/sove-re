@@ -10,13 +10,13 @@ Cognitive sovereignty is freedom of thought — not just from external manipulat
 
 It connects naturally to [cypherpunk](@/philosophy/cypherpunk.md) values (privacy as a prerequisite for free thought) and to the rationalist community that was a founding track at [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.md).
 
-## Concepts
+### Concepts
 - **Cognitive Security (CogSec)** — protecting one's epistemic environment from manipulation, misinformation, and adversarial persuasion. Analogous to OpSec for information.
 - **Rationality** — developing reliable mental tools for forming accurate beliefs and making good decisions.
 - **Meditation / introspection** — practices for observing and moderating one's own mental processes.
 - **Epistemic autonomy** — forming beliefs through one's own reasoning rather than deference to authority or social pressure.
 
-# See Also
+## See Also
 - [Cypherpunk](@/philosophy/cypherpunk.md)
 - [d/acc](@/philosophy/dacc.md)
 - [Pluralism](@/philosophy/pluralism.md)

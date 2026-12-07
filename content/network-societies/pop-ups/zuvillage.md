@@ -8,10 +8,10 @@ tags = ["pop-up cities", "zuzalu", "governance"]
 
 A ZuVillage is a specific style of pop-up villages in the bluprint of [Zuzalu](@/network-societies/pop-ups/zuzalu/_index.md) to promote open source technology and seek avenues of "human flourishing" as opposed to profit or centralized power. Core characteristics are diversity, curiosity, kindness, health, decentralization. They are incubators for new technologies, from cryptography to social structure experiments.
 
-# The Zuzalu Nonprofit Organization 
+## The Zuzalu Nonprofit Organization 
 While the role of the nonprofit is not yet concrete, some ideas below come from [Zuzalu.city](https://zuzalu.gitbook.io/zuzalu-beta-docs/welcome/what-is-zuzalu#id-2023-first-zuzalu)
 
-## 2024: Open Frontier
+### 2024: Open Frontier
 
 At the end of 2023, the Zuzalu frontier was opened:
 
@@ -31,7 +31,3 @@ In 2024, Zuzalu has grown into a decentralised movement with many initiatives.
 
 ⚠️ There is no official Zuzalu account, so watch out for anything that claims to be a single source of truth for "Zuzalu" as a whole. 
 
-
-# Discussion
-* [Zuzalu.city subforum](https://forum.sove.re/category/28/zuzalu-city)
-* [Zuzalu Charter/Constitution discussion](https://forum.sove.re/topic/35/zuvillage-charter-constitution)

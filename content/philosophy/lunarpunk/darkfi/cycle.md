@@ -6,34 +6,34 @@ date = 2025-01-20
 tags = ["lunarpunk", "privacy", "cypherpunk", "solarpunk"]
 +++
 
-## Core Concepts
+### Core Concepts
 Sci-fi expands possibilities; crypto is actionable sci-fi
 Solarpunk: optimistic, transparent, DAO-focused
 Lunarpunk: privacy-focused, skeptical, preparing for conflict
-## Key Contrasts
-### Solarpunk
+### Key Contrasts
+#### Solarpunk
 Transparent infrastructure
 Public collaboration
 Institutional acceptance
 Potentially fragile
-### Lunarpunk
+#### Lunarpunk
 Privacy-enhanced tools
 Underground resistance
 Anticipates conflict
 Antifragile design
-## Antifragility
+### Antifragility
 Lunarpunk thrives under pressure
 Privacy protects users during crackdowns
 Regulatory pressure strengthens system
-## Outcome
+### Outcome
 Lunarpunk offers resilience solarpunk lacks
 Privacy essential for long-term survival
 Solarpunk must embrace privacy ("go dark") to succeed
 
-# More
+## More
 Interview with the author: https://diffractionscollective.org/zero-knowledge-during-the-dark-lunar-cycle-w-rachel-rose-oleary/
 
-# Mirror
+## Mirror
 via https://dark.fi/insights/dark-side-of-the-cycle.html as of January 2025
 
 
